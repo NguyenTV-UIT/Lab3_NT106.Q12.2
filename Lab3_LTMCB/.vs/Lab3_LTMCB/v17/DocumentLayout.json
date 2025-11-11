@@ -1,0 +1,136 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\UIT_(BaiHoc-BaiTap)\\Year2_Se1\\Network_Programing\\Lab3_LTMCB\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7A2B4DEB-64C7-4A2C-BD07-FDE16811974F}|Bai6\\Bai6.csproj|d:\\uit_(baihoc-baitap)\\year2_se1\\network_programing\\lab3_ltmcb\\bai6\\server.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A2B4DEB-64C7-4A2C-BD07-FDE16811974F}|Bai6\\Bai6.csproj|solutionrelative:bai6\\server.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A2B4DEB-64C7-4A2C-BD07-FDE16811974F}|Bai6\\Bai6.csproj|d:\\uit_(baihoc-baitap)\\year2_se1\\network_programing\\lab3_ltmcb\\bai6\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A2B4DEB-64C7-4A2C-BD07-FDE16811974F}|Bai6\\Bai6.csproj|solutionrelative:bai6\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A2B4DEB-64C7-4A2C-BD07-FDE16811974F}|Bai6\\Bai6.csproj|D:\\UIT_(BaiHoc-BaiTap)\\Year2_Se1\\Network_Programing\\Lab3_LTMCB\\bai6\\server.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7A2B4DEB-64C7-4A2C-BD07-FDE16811974F}|Bai6\\Bai6.csproj|solutionrelative:bai6\\server.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A2B4DEB-64C7-4A2C-BD07-FDE16811974F}|Bai6\\Bai6.csproj|D:\\UIT_(BaiHoc-BaiTap)\\Year2_Se1\\Network_Programing\\Lab3_LTMCB\\bai6\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7A2B4DEB-64C7-4A2C-BD07-FDE16811974F}|Bai6\\Bai6.csproj|solutionrelative:bai6\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A2B4DEB-64C7-4A2C-BD07-FDE16811974F}|Bai6\\Bai6.csproj|D:\\UIT_(BaiHoc-BaiTap)\\Year2_Se1\\Network_Programing\\Lab3_LTMCB\\bai6\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7A2B4DEB-64C7-4A2C-BD07-FDE16811974F}|Bai6\\Bai6.csproj|solutionrelative:bai6\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A2B4DEB-64C7-4A2C-BD07-FDE16811974F}|Bai6\\Bai6.csproj|d:\\uit_(baihoc-baitap)\\year2_se1\\network_programing\\lab3_ltmcb\\bai6\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A2B4DEB-64C7-4A2C-BD07-FDE16811974F}|Bai6\\Bai6.csproj|solutionrelative:bai6\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Dashboard.cs",
+              "DocumentMoniker": "D:\\UIT_(BaiHoc-BaiTap)\\Year2_Se1\\Network_Programing\\Lab3_LTMCB\\Bai6\\Dashboard.cs",
+              "RelativeDocumentMoniker": "Bai6\\Dashboard.cs",
+              "ToolTip": "D:\\UIT_(BaiHoc-BaiTap)\\Year2_Se1\\Network_Programing\\Lab3_LTMCB\\Bai6\\Dashboard.cs",
+              "RelativeToolTip": "Bai6\\Dashboard.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAABEAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T13:09:56.878Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Dashboard.cs [Design]",
+              "DocumentMoniker": "D:\\UIT_(BaiHoc-BaiTap)\\Year2_Se1\\Network_Programing\\Lab3_LTMCB\\Bai6\\Dashboard.cs",
+              "RelativeDocumentMoniker": "Bai6\\Dashboard.cs",
+              "ToolTip": "D:\\UIT_(BaiHoc-BaiTap)\\Year2_Se1\\Network_Programing\\Lab3_LTMCB\\Bai6\\Dashboard.cs [Design]",
+              "RelativeToolTip": "Bai6\\Dashboard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T13:09:55.434Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Client.cs",
+              "DocumentMoniker": "D:\\UIT_(BaiHoc-BaiTap)\\Year2_Se1\\Network_Programing\\Lab3_LTMCB\\Bai6\\Client.cs",
+              "RelativeDocumentMoniker": "Bai6\\Client.cs",
+              "ToolTip": "D:\\UIT_(BaiHoc-BaiTap)\\Year2_Se1\\Network_Programing\\Lab3_LTMCB\\Bai6\\Client.cs",
+              "RelativeToolTip": "Bai6\\Client.cs",
+              "ViewState": "AgIAAG0AAAAAAAAAAAApwIEAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T12:59:23.012Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Server.cs",
+              "DocumentMoniker": "D:\\UIT_(BaiHoc-BaiTap)\\Year2_Se1\\Network_Programing\\Lab3_LTMCB\\Bai6\\Server.cs",
+              "RelativeDocumentMoniker": "Bai6\\Server.cs",
+              "ToolTip": "D:\\UIT_(BaiHoc-BaiTap)\\Year2_Se1\\Network_Programing\\Lab3_LTMCB\\Bai6\\Server.cs",
+              "RelativeToolTip": "Bai6\\Server.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAYwD8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T12:53:02.589Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Client.cs [Design]",
+              "DocumentMoniker": "D:\\UIT_(BaiHoc-BaiTap)\\Year2_Se1\\Network_Programing\\Lab3_LTMCB\\Bai6\\Client.cs",
+              "RelativeDocumentMoniker": "Bai6\\Client.cs",
+              "ToolTip": "D:\\UIT_(BaiHoc-BaiTap)\\Year2_Se1\\Network_Programing\\Lab3_LTMCB\\Bai6\\Client.cs [Design]",
+              "RelativeToolTip": "Bai6\\Client.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T12:51:30.957Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Server.cs [Design]",
+              "DocumentMoniker": "D:\\UIT_(BaiHoc-BaiTap)\\Year2_Se1\\Network_Programing\\Lab3_LTMCB\\Bai6\\Server.cs",
+              "RelativeDocumentMoniker": "Bai6\\Server.cs",
+              "ToolTip": "D:\\UIT_(BaiHoc-BaiTap)\\Year2_Se1\\Network_Programing\\Lab3_LTMCB\\Bai6\\Server.cs [Design]",
+              "RelativeToolTip": "Bai6\\Server.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T12:46:57.389Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
